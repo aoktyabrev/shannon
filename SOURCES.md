@@ -542,10 +542,88 @@ available to us; that was wrong, and `RESULTS.md` says so at the point where the
 
 ## Venue quotations — Discrete Applied Mathematics (Stage J.0)
 
-Publisher pages, not arXiv: these are checked by `scripts/j_venue.py` against the dumps in `sources/venue/`
-(URL, HTTP status and SHA-256 beside each), and that script also requires every quotation below to appear
-here verbatim. The Guide for Authors is the Internet Archive copy of 2024-01-08 — dated evidence, because
-sciencedirect.com answers 403 to this host; the Elsevier AI policy and pricing pages are live dumps.
+Publisher pages, not arXiv: checked by `scripts/j_venue.py` against `sources/venue/` (URL, HTTP status and
+SHA-256 beside each); that script also requires every quotation below to appear here verbatim. The live
+Guide for Authors was read in a browser by the author and pasted on 2026-10-16 (sciencedirect.com answers
+403 to this host); the Internet Archive copy of 2024-01-08 is kept as dated evidence; the Elsevier AI
+policy and pricing pages are live dumps.
+
+**dam_guide_for_authors_live_2026-10-16** — https://www.sciencedirect.com/journal/discrete-applied-mathematics/publish/guide-for-authors
+
+*article type for a long paper (live):*
+> Contribution - Full length original research article of more than 10 pages.
+
+*Communications go through a board member (live):*
+> Please note that Communications should be sent directly to a member of the Editorial Board chosen by the author.
+
+*one appeal, and nothing said about resubmission:*
+> Only one appeal per submission will be considered and the decision will be final.
+
+*a preprint is not prior publication (live):*
+> The work described has not been published previously except in the form of a preprint, abstract, published lecture, academic thesis, or registered report.
+
+*preprints (live):*
+> Sharing preprints, such as on a preprint server, will not count as prior publication.
+
+*AI support allowed, not as a substitute:*
+> Authors preparing a manuscript for this journal may use AI tools to support them. However, these tools must never be used as a substitute for human critical thinking, expertise, and evaluation.
+
+*AI declaration: placement (live):*
+> should be placed in a new section before the reference list
+
+*AI declaration: section title (live):*
+> Title of new section: Declaration of generative AI and AI-assisted technologies in the manuscript preparation process.
+
+*AI declaration: the template:*
+> Statement: During the preparation of this work the author(s) used [NAME OF TOOL/SERVICE] to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.
+
+*tool use made clear to readers:*
+> Ensuring the use of any tools or sources, AI based or otherwise, is made clear and transparent to readers.
+
+*sources required, PDF not a source:*
+> Submit files with .doc/.docx extensions for Word and .tex for LaTeX files. A PDF is not an acceptable source file.
+
+*sources at submission or revision:*
+> You will be asked to provide all relevant editable source files upon submission or revision.
+
+*affiliation with postal address:*
+> Ensure that you provide the full name and postal address of each affiliation, including the country name.
+
+*abstract length:*
+> abstract that does not exceed 250 words
+
+*keywords:*
+> You are required to provide 1 to 7 keywords for indexing purposes.
+
+*highlights:*
+> Highlights should consist of 3 to 5 bullet points, each a maximum of 85 characters, including spaces.
+
+*highlights file name:*
+> with the word "highlights" included in the file name
+
+*research data, option C:*
+> Cite and link to this dataset in your article.
+
+*dataset tag:*
+> Add [dataset] immediately before your reference.
+
+*preprint references:*
+> Include the word "preprint" or the name of the preprint server as part of your reference, and provide the preprint DOI.
+
+*reference list order:*
+> The list of references should be arranged alphabetically and then numbered (numbers in square brackets).
+
+*competing interests via the tool:*
+> Authors with no competing interests to declare should select the option "I have nothing to declare."
+
+*the funding sentence:*
+> This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+*gender-neutral wording:*
+> Wherever possible, avoid using "he, she," or "he/she."
+
+*APC only for open access:*
+> For open access articles, all authors understand that they are responsible for payment of the Article Publishing Charge (APC) if the manuscript is accepted.
 
 **dam_journal_page** — https://shop.elsevier.com/journals/discrete-applied-mathematics/0166-218X
 
@@ -618,8 +696,7 @@ sciencedirect.com answers 403 to this host; the Elsevier AI policy and pricing p
 *the APC range, for reference:*
 > fees range between approximately $200 and $11,400 US Dollars, excluding tax
 
-**UNVERIFIED** (could not be read from this host, and not supplied from memory):
+**UNVERIFIED** (could not be read, and not supplied from memory):
 
-* the live Guide for Authors — sciencedirect.com answers 403 to this host (dump kept); the 2024-01-08 archive copy is used, dated.
-* the APC of Discrete Applied Mathematics itself — shown only on sciencedirect.com and in Elsevier's APC list, neither reachable; only the Elsevier-wide range is quoted.
-* a limit on the number of submissions, or a rule on resubmission after rejection — the 2024 guide says nothing on either (searched for resubmi, appeal, rejected); the live page could not be read.
+* the APC of Discrete Applied Mathematics itself — shown only on the journal's open access page, not in the guide, and not reachable here; only the Elsevier-wide range is quoted; it applies only if open access is chosen.
+* a limit on the number of submissions, or a rule on resubmission after rejection — neither the 2024 copy nor the live guide (2026-10-16) states one; the live guide only allows one appeal per submission.

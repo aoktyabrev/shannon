@@ -1,51 +1,74 @@
-\begin{thebibliography}{10}
-\expandafter\ifx\csname url\endcsname\relax
-  \def\url#1{\texttt{#1}}\fi
-\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
-\expandafter\ifx\csname href\endcsname\relax
-  \def\href#1#2{#2} \def\path#1{#1}\fi
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem{shannon1956}
-C.~E. Shannon, The zero-error capacity of a noisy channel, IRE Trans. Inform. Theory 2 (1956) 8--19.
+\bibitem[Baumert et~al.(1971)Baumert, McEliece, Rodemich, Rumsey, Stanley, and Taylor]{baumert1971}
+L.~Baumert, R.~McEliece, E.~Rodemich, H.~Rumsey, R.~Stanley, and H.~Taylor.
+\newblock A combinatorial packing problem.
+\newblock In \emph{Computers in Algebra and Number Theory}. American Mathematical Society, 1971.
 
-\bibitem{lovasz1979}
-L.~Lov{\'a}sz, On the {S}hannon capacity of a graph, IEEE Trans. Inform. Theory 25 (1979) 1--7.
+\bibitem[Buys et~al.(2026)Buys, Polak, and Zuiddam]{bpz2026}
+Pjotr Buys, Sven Polak, and Jeroen Zuiddam.
+\newblock {L}ean-verified lower bounds for the {S}hannon capacity of odd cycles, 2026.
+\newblock arXiv preprint, doi:\href{https://doi.org/10.48550/arXiv.2607.29681}{10.48550/arXiv.2607.29681}.
 
-\bibitem{baumert1971}
-L.~Baumert, R.~McEliece, E.~Rodemich, H.~Rumsey, R.~Stanley, H.~Taylor, A combinatorial packing problem, in: Computers in Algebra and Number Theory, American Mathematical Society, 1971.
+\bibitem[Gao(2026)]{gao2026}
+Yu~Gao.
+\newblock A recursive construction improving the lower bound on the {S}hannon capacity of $c_7$, 2026.
+\newblock arXiv preprint, doi:\href{https://doi.org/10.48550/arXiv.2607.27869}{10.48550/arXiv.2607.27869}.
 
-\bibitem{mathew2017}
-K.~A. Mathew, P.~R.~J. {\"O}sterg{\aa}rd, New lower bounds for the {S}hannon capacity of odd cycles, Des. Codes Cryptogr. 84 (2017) 13--22, arXiv:1504.01472.
+\bibitem[Itty et~al.(2026)Itty, Rosin, Carstensen, and Reichman]{itty2026}
+Nathaniel Itty, Christopher~D. Rosin, Chase Carstensen, and Daniel Reichman.
+\newblock Improved lower bounds for the {S}hannon capacity of odd cycles, 2026.
+\newblock arXiv preprint, doi:\href{https://doi.org/10.48550/arXiv.2607.21517}{10.48550/arXiv.2607.21517}.
 
-\bibitem{polak2019}
-S.~C. Polak, A.~Schrijver, New lower bound on the {S}hannon capacity of $c_7$ from circular graphs, Inform. Process. Lett. 143 (2019) 37--40, arXiv:1808.07438.
-\newblock \href {https://doi.org/10.1016/j.ipl.2018.11.006} {\path{doi:10.1016/j.ipl.2018.11.006}}.
+\bibitem[Lov{\'a}sz(1979)]{lovasz1979}
+L{\'a}szl{\'o} Lov{\'a}sz.
+\newblock On the {S}hannon capacity of a graph.
+\newblock \emph{IEEE Trans. Inform. Theory}, 25:\penalty0 1--7, 1979.
 
-\bibitem{itty2026}
-N.~Itty, C.~D. Rosin, C.~Carstensen, D.~Reichman, Improved lower bounds for the {S}hannon capacity of odd cycles, arXiv preprint (2026).
-\newblock \href {https://doi.org/10.48550/arXiv.2607.21517} {\path{doi:10.48550/arXiv.2607.21517}}.
+\bibitem[Mathew and {\"O}sterg{\aa}rd(2017)]{mathew2017}
+K.~Ashik Mathew and Patric R.~J. {\"O}sterg{\aa}rd.
+\newblock New lower bounds for the {S}hannon capacity of odd cycles.
+\newblock \emph{Des. Codes Cryptogr.}, 84:\penalty0 13--22, 2017.
+\newblock arXiv:1504.01472.
 
-\bibitem{gao2026}
-Y.~Gao, A recursive construction improving the lower bound on the {S}hannon capacity of $c_7$, arXiv preprint (2026).
-\newblock \href {https://doi.org/10.48550/arXiv.2607.27869} {\path{doi:10.48550/arXiv.2607.27869}}.
+\bibitem[Oktiabrev(2026{\natexlab{a}})]{oktiabrev2026a}
+Artem Oktiabrev.
+\newblock The {P}olak--{S}chrijver code has exactly eight private pairs.
+\newblock Preprint, Zenodo, 2026{\natexlab{a}}.
+\newblock doi:\href{https://doi.org/10.5281/zenodo.22979509}{10.5281/zenodo.22979509}.
 
-\bibitem{bpz2026}
-P.~Buys, S.~Polak, J.~Zuiddam, {L}ean-verified lower bounds for the {S}hannon capacity of odd cycles, arXiv preprint (2026).
-\newblock \href {https://doi.org/10.48550/arXiv.2607.29681} {\path{doi:10.48550/arXiv.2607.29681}}.
+\bibitem[Oktiabrev(2026{\natexlab{b}})]{oktiabrev2026b}
+Artem Oktiabrev.
+\newblock The shape of a private pair redistributes its cost: private pairs as a property of the code.
+\newblock Preprint, Zenodo, 2026{\natexlab{b}}.
+\newblock doi:\href{https://doi.org/10.5281/zenodo.23234251}{10.5281/zenodo.23234251}.
 
-\bibitem{tandon2026}
-R.~Tandon, Strengthening recursive constructions for zero-error {S}hannon capacity, arXiv preprint (2026).
-\newblock \href {https://doi.org/10.48550/arXiv.2608.30273} {\path{doi:10.48550/arXiv.2608.30273}}.
+\bibitem[Oktiabrev(2026{\natexlab{c}})]{shannondata}
+Artem Oktiabrev.
+\newblock shannon: independent sets, verifier, scripts and preregistrations for the private-pair study of $c_7^{\boxtimes 5}$ [dataset].
+\newblock Zenodo, v1.2.0, 2026{\natexlab{c}}.
+\newblock doi:\href{https://doi.org/10.5281/zenodo.23234251}{10.5281/zenodo.23234251}.
 
-\bibitem{oktiabrev2026a}
-A.~Oktiabrev, The {P}olak--{S}chrijver code has exactly eight private pairs, Preprint, Zenodo (2026).
-\newblock \href {https://doi.org/10.5281/zenodo.22979509} {\path{doi:10.5281/zenodo.22979509}}.
+\bibitem[Polak and Schrijver(2019)]{polak2019}
+Sven~C. Polak and Alexander Schrijver.
+\newblock New lower bound on the {S}hannon capacity of $c_7$ from circular graphs.
+\newblock \emph{Inform. Process. Lett.}, 143:\penalty0 37--40, 2019.
+\newblock \doi{10.1016/j.ipl.2018.11.006}.
+\newblock arXiv:1808.07438.
 
-\bibitem{oktiabrev2026b}
-A.~Oktiabrev, The shape of a private pair redistributes its cost: private pairs as a property of the code, Preprint, Zenodo (2026).
-\newblock \href {https://doi.org/10.5281/zenodo.23234251} {\path{doi:10.5281/zenodo.23234251}}.
+\bibitem[Shannon(1956)]{shannon1956}
+Claude~E. Shannon.
+\newblock The zero-error capacity of a noisy channel.
+\newblock \emph{IRE Trans. Inform. Theory}, 2:\penalty0 8--19, 1956.
 
-\bibitem{shannonrepo}
-A.~Oktiabrev, shannon: sets, verifier, scripts and preregistrations for the private-pair study, \url{https://github.com/aoktyabrev/shannon}, archived with the two preprints (2026).
+\bibitem[Tandon(2026)]{tandon2026}
+Ravi Tandon.
+\newblock Strengthening recursive constructions for zero-error {S}hannon capacity, 2026.
+\newblock arXiv preprint, doi:\href{https://doi.org/10.48550/arXiv.2608.30273}{10.48550/arXiv.2608.30273}.
 
 \end{thebibliography}

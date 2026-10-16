@@ -1,0 +1,5 @@
+The Polak-Schrijver 367-word code in C7^5 has exactly eight private pairs.
+A pair's forbidden and penalised regions always add up to 2*3^d vertices.
+The five shapes of a private pair trade forbidden cost for penalised cost.
+Up to symmetry, all nine-pair codes found share the same 16 forbidden regions.
+Against them the best auxiliary set found has 366 words, one short of 367.

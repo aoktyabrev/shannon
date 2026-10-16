@@ -58,3 +58,5 @@ paper/*.log
 paper/*.out
 paper/*.blg
 paper/*.spl
+paper/package/
+paper/dam-submission.zip
